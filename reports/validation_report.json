@@ -1,0 +1,61 @@
+{
+  "cleaning": {
+    "customers_rows_before": 210,
+    "customers_rows_after": 200,
+    "orders_rows_before": 615,
+    "orders_rows_after": 600,
+    "duplicate_customers_removed": 10,
+    "duplicate_orders_removed": 15,
+    "amounts_estimated": 12,
+    "final_rows": 600
+  },
+  "validation_raw_orders": [
+    {
+      "rule": "order_id is unique",
+      "passed": false,
+      "bad_rows": 30
+    },
+    {
+      "rule": "amount has no missing values",
+      "passed": false,
+      "bad_rows": 12
+    },
+    {
+      "rule": "order_date format is YYYY-MM-DD",
+      "passed": false,
+      "bad_rows": 172
+    }
+  ],
+  "validation_clean_data": [
+    {
+      "rule": "order_id is unique",
+      "passed": true,
+      "bad_rows": 0
+    },
+    {
+      "rule": "amount has no missing values",
+      "passed": true,
+      "bad_rows": 0
+    },
+    {
+      "rule": "email has no missing values",
+      "passed": true,
+      "bad_rows": 0
+    },
+    {
+      "rule": "city has no missing values",
+      "passed": true,
+      "bad_rows": 0
+    },
+    {
+      "rule": "order_date has no missing values",
+      "passed": true,
+      "bad_rows": 0
+    },
+    {
+      "rule": "order_date is in Jan-Jun 2024",
+      "passed": true,
+      "bad_rows": 0
+    }
+  ]
+}
